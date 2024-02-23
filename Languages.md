@@ -51,6 +51,8 @@ Haitian
 
 
 # Notes and tips
+* 한국어 is specific to South Korean
+* Kreyòl ayisyen is used, assuming that the reports of Hatian spoken language are in reference to Hatian Creole, as opposed to Hatian French
 * Flags are cute, but not a good way to indicate language. 
 
 # References and resources
