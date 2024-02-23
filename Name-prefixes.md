@@ -1,42 +1,41 @@
-This is a common field on forms, but... do you really need it? Fewer fields are better! 
+This is a common field on forms, but... do you really need it? Titles can be complicated, both because they vary so much by cultural context, and that they may share information the person does not want to divulge (gender, marital status...)
+
+This is one to consider carefully before implementing.
 
 
 # Common options
-* Mr.
-* Mrs.
-* Miss
-* Ms.
-* Mx.
-* Dr.
 
+```
+Mr.
+Mrs.
+Miss
+Ms.
+Mx.
+Dr.
+```
 
-
-# Less common options
+# Some less common options
 
 Academic
-* Prof.
-* Ph.D. 
-* M.D.
+```
+Prof.
+Ph.D. 
+M.D.
+```
 
 Military
-* Capt. (for Captain)
-* Lt. (for Lieutenant)
-* Sgt. (for Sergeant)
-* Cpl. (for Corporal)
-
-Religious
-* Rev. (for Reverend)
-* Fr. (for Father, typically used in religious contexts)
-* Sr. (for Sister, also used in religious contexts)
-
-Knighthoods
-* Sir (for knighted individuals)
-* Dame (for knighted women)
-
+```
+Gen.
+Capt.
+Lt.
+Sgt.
+Cpl.
+```
 
 # Notes and tips
 * There may be a lot of variations in this depending on context and cultural norms
 * Titles shouldn't be required, or if they are, an "other" or "not specified" should be provided
+* Format of titles may change depending on which style guide your organization follows
 
 
 # References and resources
